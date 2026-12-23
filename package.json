@@ -1,5 +1,8 @@
 {
   "name": "wapijs",
+  "files": [
+    "wapi.js"
+  ],
   "version": "0.0.1",
   "description": "A centralized source for the latest functioning wapi.js file for easy use in your whatsapp project.",
   "main": "wapi.js",

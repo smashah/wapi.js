@@ -102,3 +102,13 @@ dist
 
 # TernJS port file
 .tern-port
+
+# Local secrets
+.env.*
+.dev.vars
+.dev.vars.*
+.runtimeconfig*.json
+!.env.example
+!.env.sample
+!.env.template
+!.dev.vars.example
